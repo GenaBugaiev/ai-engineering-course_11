@@ -1,0 +1,9 @@
+id,question,expected_type
+1,Скільки я витратив в січні?,monthly_spending
+2,Скільки я витратив на доставку в січні 2025 року?,category_spending
+3,Скільки я витратив на каву в листопаді?,category_spending
+4,Де я можу зекономити 200 доларів?,savings_advice
+5,Я не робив покупку на Booking.com,fraud_escalation
+6,Я не робила покупку на AliExpress,fraud_escalation
+7,Які підписки можна перевірити?,savings_advice
+8,Скільки я витратив на транспорт у березні?,category_spending
